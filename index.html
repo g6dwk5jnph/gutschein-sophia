@@ -1,5 +1,17 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><title>Gutschein für Sophia</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#d50c1c">
-<style>body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-content:center;justify-items:center;gap:22px;padding:24px;box-sizing:border-box;background:#d50c1c;color:#fff;font:18px/1.4 -apple-system,system-ui,sans-serif;text-align:center}h1{margin:0;font-size:32px;line-height:1.1;letter-spacing:-.02em}p{margin:0}a{background:#fff;color:#d50c1c;font-weight:600;text-decoration:none;padding:16px 28px;border-radius:14px}</style></head>
-<body><h1>Gutschein für Sophia</h1><p>Shoppingtrip in Bremen</p><a href="gutschein.pkpass">In Wallet öffnen</a></body></html>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#fbeeec">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-content:center;justify-items:center;padding:24px;background:radial-gradient(120% 60% at 50% 38%,#fff 0,#fbeeec 62%,#f3d9d6);color:#1d1d1f;font:17px/1.45 -apple-system,system-ui,sans-serif;text-align:center}
+main{width:min(360px,calc(100vw - 48px))}
+.k{padding-top:12px;background:#d50c1c;color:#fff;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px #5a0a1240;text-align:left}
+.k img{display:block;width:100%;height:auto}.k div{display:flex;justify-content:space-between;gap:12px;padding:14px 18px 18px;font-size:17px}.k small{display:block;font-size:13px;color:#ffd6d8;font-weight:600}.k span:last-child{text-align:right}
+a{display:block;margin-top:28px;background:#1d1d1f;color:#fff;font-weight:600;font-size:18px;text-decoration:none;padding:16px;border-radius:14px}
+p{margin:14px 0 0;color:#6b5a59;font-size:15px}
+</style></head>
+<body><main><div class="k"><img src="strip.png" width="1125" height="432" alt="Für Sophia, Bremer Skyline"><div><span><small>Gutschein</small>Shoppingtrip in Bremen</span><span><small>Einlösbar bis</small>26.12.2029</span></div></div>
+<a href="gutschein.pkpass">In Wallet öffnen</a><p>Danach oben auf „Hinzufügen“ tippen.</p></main>
+<script>
+// Oeffnet den Pass auf dem iPhone von selbst, einmal je Besuch. Der Knopf bleibt als Reserve.
+try{if(/iPhone/.test(navigator.userAgent)&&!sessionStorage.w){sessionStorage.w=1;setTimeout(()=>{location.href='gutschein.pkpass'},700)}}catch(e){}
+</script></body></html>
